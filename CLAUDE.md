@@ -62,3 +62,5 @@ Game state lives in `useGameState` composable (reactive Vue refs, not Pinia). Th
 - **Site**: joes-splat-factory (ID: d63c6446-b8bd-41f8-9354-e18d0cba81b0)
 - **URL**: https://joes-splat-factory.netlify.app
 - **GitHub repo**: dizid/game-colors-joe
+- **GA4**: measurement ID G-F9VNJ22KNW (property 567021714 "Joes Splat Factory", stream 16469418027, account dizid 285785). gtag.js snippet lives in `index.html` `<head>`.
+- **Deploy previews**: Netlify does not build PR previews for this repo; use a draft deploy (`netlify deploy --dir=dist --alias <name>`, no `--prod`).
